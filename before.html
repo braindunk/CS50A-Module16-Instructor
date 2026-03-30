@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Decorative Content with :before + :after</title>
+        <style>
+            .decorate-me:before {
+                /* unicode arrow 
+                  (for character codes: https://www.w3schools.com/charsets/ref_utf_arrows.asp) 
+                  (use of unicode in css: https://stackoverflow.com/questions/10393462/placing-unicode-character-in-css-content-value
+                */
+                /* content:"» ";   */
+                content:"\1F607";
+                color:green;
+                position: relative;
+                left: -3px;
+            }
+
+            .clearfix div {
+              float: left;
+            }
+          .clearfix:after {
+            content:"";
+            display:table;
+            clear:both;
+          }
+        </style>
+    </head>
+    <body>
+        <p>It is common to see the :after and :before pseudo classes
+          written with two colons (legacy format).</p>
+        <p class="decorate-me">p::before is same as p:before</p>
+      
+      <section class="clearfix">
+        <div>Stuff</div>
+        <div>More Stuff</div>
+      </section>
+      <p>I am more text after some floated elements.</p>
+    </body>
+</html>

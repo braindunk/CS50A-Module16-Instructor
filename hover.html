@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Hover Pseudo-Class</title>
+        <style>
+            /* typical css rule selector applies to elements ALWAYS */
+            a {
+                color:blue;
+            }
+            /* pseudo-class selector applies to elements ONLY WHEN THE CONDITION IS MET */
+            a:hover {
+                color:red;
+                background-color:yellow;
+            }
+            a:active {
+                color:purple;
+                background-color:pink;
+            }
+            h1 {
+                background-color:pink;
+            }
+            h1:hover {
+                background-color:orange;
+                font-family:Arial;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Hover Works with All elements</h1>
+        <p>
+            <a href="https://www.santarosa.edu">
+                SRJC Home Page
+            </a>
+        </p>
+    </body>
+</html>

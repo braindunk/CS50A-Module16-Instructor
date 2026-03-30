@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Simple HTML Form</title>
+        <style>
+            /* pseudo-class for bad form inputs */
+            input:invalid {
+                background-color:yellow;
+                color:red;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>A Form</h1>
+        <!-- every form must start with parent form element -->
+        <!-- action attribute defines a URL to send the user's form submission to -->
+        <form action="https://formspree.io/ethanw@aol.com" method="POST">
+            <p>
+                Email
+                <input type="email" name="address" required>
+            </p>
+            
+            <p>
+                <input type="submit" name="sub_button" value="Do It!">
+            </p>
+        </form>
+    </body>
+</html>

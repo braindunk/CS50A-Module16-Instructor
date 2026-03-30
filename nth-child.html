@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>nth-child Pseudo Class</title>
+        <style>
+        /* n starts at 0 and goes up by 1 automatically */
+            .parent p:nth-child(3n+1) {
+                color:green;
+            }
+            p:nth-child(6) {
+              color: purple;
+              font-weight:bold;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <section class="parent">
+            <p>Paragraph 1</p>
+            <p>Paragraph 2</p>
+            <p>Paragraph 3</p>
+            <p>Paragraph 4</p>
+            <p>Paragraph 5</p>
+            <p>Paragraph 6</p>
+        </section>
+    </body>
+</html>

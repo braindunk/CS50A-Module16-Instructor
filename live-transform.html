@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>LIVE CSS transform and transition Properties</title>
+        <style>
+          div {
+            margin: 20px;
+            width: 25%;
+            padding: 10px;
+            color: white;
+            display: inline-block;
+            background-color: black;
+          }
+          #box1 {
+            background-color: red;
+            transform: rotate(28deg) skew(11deg);
+            transition: all 2s;
+          }
+          #box1:hover {
+            background-color: blue;
+            transform: rotate(0deg);
+          }
+          #box2 {
+            background-color:rgba(255,0,0,0.25);
+            transform: scale(1.1,2);
+            font-size:20px;
+            color:white;
+            transition:all 1s;
+          }
+          /* we apply a 2nd css rule when user points thanks to :hover */
+          #box2:hover {
+            font-size:30px;
+            background-color:rgba(0,255,0,0.75);
+            transform:scale(1.5) rotate(30deg);
+          }
+          #box3 {
+            background-color:orange;
+            transform:
+              skew(15deg)
+              rotateX(51deg)
+              rotateZ(43deg);
+            transform-style: preserve-3d;
+            border-radius: 16px;
+            box-shadow: 
+              1px 1px 0 1px #f9f9fb,
+              -1px 0 28px 0 rgba(34, 33, 81, 0.01),
+              28px 28px 28px 0 rgba(34, 33, 81, 0.25);
+            transition: 
+              transform 0.4s ease-in-out,
+              box-shadow 0.8s ease-in;
+          }
+          #box3:hover {
+            transform:
+              skew(0deg)
+              translate3d(0px, -16px, 0px)
+              rotateX(0deg)
+              rotateZ(20deg);
+            box-shadow: 
+              1px 1px 0 1px #f9f9fb,
+              -1px 0 28px 0 rgba(34, 33, 81, 0.01),
+              54px 54px 28px -10px rgba(34, 33, 81, 0.15);
+          }
+        </style>
+    </head>
+    <body>
+        <h1>transform Examples</h1>
+        <div id="box1">
+            Box 1
+        </div>
+        <div id="box2">
+            Box 2
+        </div>
+        <div id="box3">
+            Box 3
+        </div>
+    </body>
+</html>

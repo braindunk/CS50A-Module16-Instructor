@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Pseudo Class Selectors: nth-of-type, only-of-type</title>
+        <style>
+            section p:nth-of-type(even) {
+                color:purple;
+            }
+            article p:only-of-type {
+                color:red;
+            }
+        </style>
+    </head>
+    <body>
+        <section>
+            <p>I am the first paragraph.</p>
+            <blockquote>Quote!</blockquote>
+            <p>I am the second.</p>
+            <p>I am third and last</p>
+            <p>I am the first paragraph.</p>
+            <blockquote>Quote!</blockquote>
+            <p>I am the second.</p>
+            <p>I am third and last</p>
+            <p>I am the first paragraph.</p>
+            <blockquote>Quote!</blockquote>
+            <p>I am the second.</p>
+            <p>I am third and last</p>
+        </section>
+        
+        <article>
+            <p>I am the first paragraph.</p>
+        </article>
+        
+            <p>I am the second paragraph.</p>
+            <p>I am third and last</p>
+    </body>
+</html>

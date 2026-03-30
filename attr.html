@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Interactive CSS Tooltip Example using attr() property value</title>
+        <style>
+          .tip {
+            position:relative;
+          }
+          .tip:hover:before {
+            content: attr(aria-label);
+            padding: 2px 8px;
+            background: #222;
+            color: #fff;
+            position:absolute;
+            font-family:Courier;
+            top:-20px;
+            left:50%;
+            white-space:nowrap;
+          }
+        </style>
+    </head>
+    <body>
+        <h1>Heading</h1>
+        <h2>Another Heading</h2>
+        <p>
+          <a href="#" class="tip" title="my title text" aria-label="My tooltip content">
+            link with a tooltip
+          </a>
+        </p>
+        <p>
+          <a href="#" class="tip" title="my title text" aria-label="Unique content">
+            link with a tooltip
+          </a>
+        </p>
+        <p>
+          <a href="#" class="tip" title="my title text" aria-label="This guy's tip">
+            link with a tooltip
+          </a>
+        </p>
+    </body>
+</html>

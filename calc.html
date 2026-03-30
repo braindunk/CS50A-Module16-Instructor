@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS abilities: special calc() property values</title>
+        <style>
+            /* calc() example, instead of using negative margin-right to eliminate gap between inline-block elements */
+            h1 {
+                width:calc(50% - 4px);
+                display:inline-block;
+            }
+            h2 {
+                width:50%;
+                display:inline-block;
+            }
+
+          body {
+            margin: 0;
+          }
+          main {
+            height: calc(100vh - 30px);
+            padding: 5px;
+            box-sizing: border-box;
+            background-color: pink;
+          }
+          footer {
+            height: 30px;
+            padding: 5px;
+            box-sizing: border-box;
+            background-color: yellow;
+          }
+            
+        </style>
+    </head>
+    <body>
+      <main>
+        <h1>Heading</h1>
+        <h2>Another Heading</h2>
+      </main>
+      <footer>
+        Footie!
+      </footer>
+    </body>
+</html>

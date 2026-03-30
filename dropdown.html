@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Interactive CSS Dropdown Menu Example</title>
+    <style>
+        /* parent list for menus */
+        
+        .dropdown {
+            display: inline-block;
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+        /* top-level menu items */
+        
+        .dropdown>li {
+            position: relative;
+            padding: 10px;
+            border: 2px solid #ccc;
+            display: inline-block;
+        }
+        /* dropdown menu, initially hidden */
+        
+        .dropdown>li>ul {
+            list-style-type: none;
+            visibility: hidden;
+            position: absolute;
+            left: 0;
+            width: 100%;
+            background-color: #fff;
+            margin: 0;
+            padding: 10px;
+            border: 1px solid #ddd;
+            z-index: 1;
+            opacity:0;
+            top:20px;
+            transition:all 1s ease-out;
+        }
+        /* reveal dropdown menu when parent list item is hovered */
+        
+        .dropdown>li:hover>ul {
+            visibility: visible;
+            opacity:1;
+            top:35px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- role="navigation" not allowed on ul in html 5.3 -->
+    <nav>
+        <ul class="dropdown">
+            <li><a href="#">Menu 1</a>
+                <ul>
+                    <li><a href="#">Link One</a></li>
+                    <li><a href="#">Link Two</a></li>
+                    <li><a href="#">Link Three</a></li>
+                    <li><a href="#">Link Four</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Menu 2</a>
+                <ul>
+                    <li><a href="#">Link One</a></li>
+                    <li><a href="#">Link Two</a></li>
+                    <li><a href="#">Link Three</a></li>
+                    <li><a href="#">Link Four</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Menu 3</a>
+                <ul>
+                    <li><a href="#">Link One</a></li>
+                    <li><a href="#">Link Two</a></li>
+                    <li><a href="#">Link Three</a></li>
+                    <li><a href="#">Link Four</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Main Content: CSS Hover Dropdown Menu</h1>
+        <p>This technique relies on CSS :hover pseudo-class.</p>
+        <p>By combining rules with selectors for a parent's hover state, this technique shows or hides a child list.</p>
+        <p><em>Because this uses the hover interaction, the parent menu item may also contain a hyperlink.</em></p>
+    </main>
+</body>
+
+</html>

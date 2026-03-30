@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>LIVE Nested CSS Rules Example</title>
+  <style>
+    ul.dropdown {
+      /* ul with class="dropdown" */
+      list-style-type: none;
+      background-color: red;
+      
+      li {
+        /* li child of ul with class="dropdown" */
+        background-color: orange;
+        
+        ul {
+          /* ul child of li child of ul with class="dropdown" */
+          list-style-type: square;
+          background-color: blue;
+          
+          li {
+            /* li child of ul child of li child of ul with class="dropdown" */
+            background-color: green;
+          }
+        }
+      }
+      
+    }
+  </style>
+</head>
+
+<body>
+  <!-- menu -->
+  <nav>
+    <ul class="dropdown">
+      <li><a href="#">Menu 1</a>
+        <!-- dropdown menu 1 -->
+        <ul>
+          <li><a href="#">Link One</a></li>
+          <li><a href="#">Link Two</a></li>
+          <li><a href="#">Link Three</a></li>
+          <li><a href="#">Link Four</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Menu 2</a>
+        <ul>
+          <li><a href="#">Link One</a></li>
+          <li><a href="#">Link Two</a></li>
+          <li><a href="#">Link Three</a></li>
+          <li><a href="#">Link Four</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Menu 3</a>
+        <ul>
+          <li><a href="#">Link One</a></li>
+          <li><a href="#">Link Two</a></li>
+          <li><a href="#">Link Three</a></li>
+          <li><a href="#">Link Four</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+  <main>
+    <h1>Nested CSS Rules</h1>
+    <p>Recent changes to the CSS language now allow us to nest style rules</p>
+    <p>By placing entire style rules inside another rule's declaration, the
+       browser interprets the selector of the nested rule as a descendent selector</p>
+  </main>
+</body>
+
+</html>
